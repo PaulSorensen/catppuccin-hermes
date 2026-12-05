@@ -1,0 +1,13 @@
+# Catppuccin Hermes settings for Starship. install.sh merges these keys into
+# ~/.config/starship.toml (replaces them, or inserts them if missing) and leaves
+# everything else in that file untouched.
+
+[directory]
+style = "#89b4fa"
+
+[character]
+success_symbol = "[❯](bold #89b4fa)"
+error_symbol = "[❯](bold #c8a3f4)"
+
+[cmd_duration]
+style = "bold #cba6f7"

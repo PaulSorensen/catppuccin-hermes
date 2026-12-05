@@ -1,0 +1,26 @@
+    # Catppuccin Hermes — same palette as konsole/Catppuccin Hermes.colorscheme
+    # (Color0-7 = normal, Color0-7 Intense = bright). The UI accent (mauve) and
+    # settings text color are set in custom-css.css.
+    - name: Catppuccin Hermes
+      foreground: '#cdd6f4'
+      background: '#20202a'
+      selection: '#585b70'
+      cursor: '#f5e0dc'
+      cursorAccent: null
+      colors:
+        - '#20202a'  # black
+        - '#81699e'  # red (mauve, as in Konsole)
+        - '#a6e3a1'  # green
+        - '#f9e2af'  # yellow
+        - '#89b4fa'  # blue
+        - '#f5c2e7'  # magenta
+        - '#94e2d5'  # cyan
+        - '#a6adc8'  # white
+        - '#20202a'  # bright black
+        - '#c8a3f4'  # bright red (mauve, as in Konsole)
+        - '#89d88b'  # bright green
+        - '#ebd391'  # bright yellow
+        - '#74a8fc'  # bright blue
+        - '#f2aede'  # bright magenta
+        - '#6bd7ca'  # bright cyan
+        - '#ffffff'  # bright white

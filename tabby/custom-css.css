@@ -1,0 +1,64 @@
+/* BEGIN catppuccin */
+/* Tabby derives its UI accent (--theme-primary) from ANSI color 4 (blue) and the
+   inactive nav/settings text from the foreground darkened 25% (which turns
+   #cdd6f4 into a saturated blue). Override both with Catppuccin Mocha colors.
+   !important is needed: Tabby sets these variables inline on <html>. */
+:root {
+  --bs-primary: #cba6f7 !important;
+  --bs-primary-rgb: 203, 166, 247 !important;
+  --theme-primary: #cba6f7 !important;
+  --theme-primary-less: #d7bbf9 !important;
+  --theme-primary-active-bg: #b48ef0 !important;
+  --theme-primary-fg: #1e1e2e !important;
+  /* selected row in lists, e.g. the profile selector (default: darkened blue) */
+  --bs-primary-bg: #cba6f7 !important;
+  --bs-primary-color: #1e1e2e !important;
+  /* plain text links (e.g. "Help translate Tabby"): text color, mauve on hover */
+  --bs-link-color: #cdd6f4 !important;
+  --bs-link-color-rgb: 205, 214, 244 !important;
+  --bs-link-hover-color: #cba6f7 !important;
+  --bs-link-hover-color-rgb: 203, 166, 247 !important;
+}
+/* muted text (e.g. the host/IP) on a selected row: slightly lighter than the
+   row's #1e1e2e title instead of the default light gray */
+.list-group-item.active { --bs-secondary-color: #313244 !important; }
+.list-group-item.active .text-muted,
+.list-group-item.active .description { color: #313244 !important; opacity: 1 !important; }
+/* BACKSPACE / ENTER key hints on a selected row: dark base chips with mauve
+   text instead of Bootstrap's gray secondary badge */
+.list-group-item.active .badge.text-bg-secondary {
+  background-color: #1e1e2e !important;
+  color: #cba6f7 !important;
+}
+/* info badges (e.g. "Custom" in the color scheme list): mauve chip with dark text
+   instead of Bootstrap's cyan; dark chip with mauve text on a selected (mauve) row */
+.badge.text-bg-info {
+  background-color: #cba6f7 !important;
+  color: #1e1e2e !important;
+}
+.list-group-item.active .badge.text-bg-info {
+  background-color: #1e1e2e !important;
+  color: #cba6f7 !important;
+}
+/* link-style buttons (terminal toolbar Reconnect / Unpin etc.): Tabby colors them
+   with ANSI color 8 (= background here) and Bootstrap's blue on hover */
+.btn-link {
+  --bs-btn-color: #cdd6f4 !important;
+  --bs-btn-hover-color: #cba6f7 !important;
+  --bs-btn-active-color: #cba6f7 !important;
+}
+/* inputs: placeholder in the normal text color, mauve focus border/ring
+   (defaults: foreground darkened 50% = blue, and Bootstrap's blue focus ring) */
+.form-control::placeholder { color: #cdd6f4 !important; }
+.form-control:focus {
+  border-color: #cba6f7 !important;
+  box-shadow: 0 0 0 0.2rem #cba6f7 !important;
+}
+/* tab bar: mauve active-tab indicator; inactive tab titles in subtext0 (same as
+   Sublime inactive tabs) instead of the derived blue (--theme-fg-more-2); the active tab keeps the normal text color */
+tab-header .current-tab-indicator { background: #cba6f7 !important; }
+tab-header.split-tab .tab-split-button { color: #cba6f7; }
+.tab-bar > .tabs tab-header:not(.active) { color: #a6adc8 !important; }
+/* inactive tabs / settings menu text: subtext0 instead of derived blue */
+.nav { --bs-nav-link-color: #a6adc8 !important; }
+/* END catppuccin */

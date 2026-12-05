@@ -1,0 +1,86 @@
+# paulsorensen.io .gitignore
+# Last Modified : 2026/12/04 15:37:00
+
+# ─── PROJECT-SPECIFIC ───────────────────────────────────
+ 
+# ─── AI AGENTS ──────────────────────────────────────────
+.claude/
+
+# ─── SENSITIVE CONFIG ─────────────────────────────────────
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Crypto key material
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ─── TEMPORARY FILES ────────────────────────────────────
+*~
+*.tmp
+*.swp
+*.bak
+.*.swp
+.*.swo
+
+# ─── LOG FILES ──────────────────────────────────────────
+*.log
+
+# ─── OS-SPECIFIC FILES ──────────────────────────────────
+# Linux
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# macOS
+._*
+.DS_Store
+.LSOverride
+
+# Windows
+[Dd]esktop.ini
+ehthumbs.db
+ehthumbs_vista.db
+[Tt]humbs.db
+
+# ─── PYTHON ─────────────────────────────────────────────
+__pycache__/
+venv/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.tox/
+
+# ─── GO ─────────────────────────────────────────────────
+*.exe
+vendor/
+bin/
+pkg/
+
+# ─── RUST ───────────────────────────────────────────────
+/target/
+
+# ─── DOTNET / C# ────────────────────────────────────────
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.nupkg
+.vs/
+
+# ─── IDE / TOOLING ──────────────────────────────────────
+*.code-workspace
+.idea/
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
