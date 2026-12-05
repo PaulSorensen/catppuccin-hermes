@@ -9,7 +9,7 @@ The Catppuccin Hermes color theme (inspired by Hermes Desktop Catppuccin theme) 
 - **KDE Plasma** — window/UI color scheme + custom accent color
 - **Konsole** — terminal profile + color scheme
 - **Sublime Text** — UI theme + syntax color scheme
-- **Starship** — prompt colors (directory, prompt character, command duration)
+- **Starship** — prompt colors (directory, prompt character, command duration, Python version)
 - **Tabby** — terminal color scheme (same palette as Konsole) + custom CSS for the UI colors
 
 ## Screenshot

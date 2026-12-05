@@ -11,3 +11,6 @@ error_symbol = "[❯](bold #c8a3f4)"
 
 [cmd_duration]
 style = "bold #cba6f7"
+
+[python]
+style = "bold #cdd6f4"
