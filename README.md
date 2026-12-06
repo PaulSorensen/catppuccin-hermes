@@ -69,7 +69,9 @@ a new app, use `hermes/colors.ini` as the source of truth.
 
 Other resources that match Catppuccin Hermes but aren't installed by `install.sh`:
 
-- **Firefox** — [Catppuccin Mocha (no borders)](https://addons.mozilla.org/en-US/firefox/addon/catppuccin-mocha-no-borders/) theme from Firefox
+- **Firefox** — [Catppuccin Mocha (no borders)](https://addons.mozilla.org/en-US/firefox/addon/catppuccin-mocha-no-borders/) theme for Firefox
+
+- **Obsidian** — [Catppuccin](https://github.com/catppuccin/obsidian) theme for Obsidian
 
 ## Author
 
